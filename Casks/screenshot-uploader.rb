@@ -1,12 +1,13 @@
 cask "screenshot-uploader" do
-  version "4.1.0"
-  sha256 "5434170edcfbccf7f3d574a98a24f96bd8850c3683a2ea25fe45f776d84448e4"
+  version "4.2.0"
+  sha256 "5e2e148ad8664d4d33666a661ea976e14dbd4d5a589a04bd3f3a51121cf96299"
 
   url "https://github.com/mdrzn/macos-screenshot-uploader/releases/download/v#{version}/ScreenshotUploader.zip"
   name "Screenshot Uploader"
   desc "Upload screenshots over SSH and copy the remote path for Claude Code or Codex"
   homepage "https://github.com/mdrzn/macos-screenshot-uploader"
 
+  auto_updates true
   depends_on macos: :sonoma
 
   app "Screenshot Uploader.app"

@@ -1,12 +1,13 @@
 cask "cursortrail" do
-  version "0.1"
-  sha256 "980b1651e9080862edbae46fad08713fa7bd64a6367be0e3d60a251dd797d5c0"
+  version "0.2.0"
+  sha256 "df13e07f65e4ec6d427f3c4c8020e2ad63a6f15211f02f0a656471fcf8ed891b"
 
   url "https://github.com/mdrzn/cursor-trail/releases/download/v#{version}/CursorTrail.zip"
   name "CursorTrail"
-  desc "Cursor trail and ghost copies of the pointer"
+  desc "Motion blur, cursor trails and click highlights"
   homepage "https://github.com/mdrzn/cursor-trail"
 
+  auto_updates true
   depends_on macos: :sonoma
 
   app "CursorTrail.app"
