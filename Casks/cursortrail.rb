@@ -1,6 +1,6 @@
 cask "cursortrail" do
-  version "0.2.0"
-  sha256 "df13e07f65e4ec6d427f3c4c8020e2ad63a6f15211f02f0a656471fcf8ed891b"
+  version "0.3.0"
+  sha256 "2b543650d6a2020b6bcde74016529021bf8318c656a65ac8a77e16dd882bb06a"
 
   url "https://github.com/mdrzn/cursor-trail/releases/download/v#{version}/CursorTrail.zip"
   name "CursorTrail"

@@ -1,6 +1,6 @@
 cask "menustats" do
-  version "0.4.0"
-  sha256 "fadd840449bdfadaf0c44c19e0b49cac747221b916efc5ff4941e77339b543cc"
+  version "0.5.0"
+  sha256 "2983e4f9f6d6e7b29431b5ee12856db50306b267f749aac4dae48d8a670674eb"
 
   url "https://github.com/mdrzn/menustats/releases/download/v#{version}/MenuStats.zip"
   name "MenuStats"

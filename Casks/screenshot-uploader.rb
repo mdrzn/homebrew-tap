@@ -1,6 +1,6 @@
 cask "screenshot-uploader" do
-  version "4.2.0"
-  sha256 "5e2e148ad8664d4d33666a661ea976e14dbd4d5a589a04bd3f3a51121cf96299"
+  version "4.3.0"
+  sha256 "f1a5a6ceb8573c1c911446b1d5045a4331dcfb66086024bdf13e5cf1220fcdde"
 
   url "https://github.com/mdrzn/macos-screenshot-uploader/releases/download/v#{version}/ScreenshotUploader.zip"
   name "Screenshot Uploader"
