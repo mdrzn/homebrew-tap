@@ -1,6 +1,6 @@
 cask "screenshot-uploader" do
-  version "4.0.1"
-  sha256 "3fb3220ba41e6ee3e6214e055a26f69b497b3983a4a7ae149ef52f0147208ef0"
+  version "4.1.0"
+  sha256 "5434170edcfbccf7f3d574a98a24f96bd8850c3683a2ea25fe45f776d84448e4"
 
   url "https://github.com/mdrzn/claude-screenshot-uploader/releases/download/v#{version}/ScreenshotUploader.zip"
   name "Screenshot Uploader"
