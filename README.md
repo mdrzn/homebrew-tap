@@ -1,4 +1,4 @@
-# mdrzn's Homebrew tap
+# mdrzn's Homebrew tap <a href="https://github.com/mdrzn/homebrew-tap/releases"><img align="right" height="20" src="https://shieldcn.dev/github/downloads-all/mdrzn/homebrew-tap.svg?split=true&amp;label=downloads" alt="Release downloads"></a>
 
 ```sh
 brew tap mdrzn/tap && brew trust mdrzn/tap                 # once: Homebrew asks you to trust third-party taps
@@ -12,5 +12,3 @@ The apps are open source but not notarized by Apple: `--no-quarantine` avoids th
 - [MenuStats](https://github.com/mdrzn/menustats)
 - [CursorTrail](https://github.com/mdrzn/cursor-trail)
 - [macOS Screenshot Uploader](https://github.com/mdrzn/macos-screenshot-uploader)
-
-<a href="https://github.com/mdrzn/homebrew-tap/releases"><img height="20" src="https://shieldcn.dev/github/downloads-all/mdrzn/homebrew-tap.svg?split=true&amp;label=downloads" alt="Release downloads"></a>
